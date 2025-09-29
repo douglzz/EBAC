@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento de Programadores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Evento de Programadores (17/01)</h1>
+    </header>
+
+    <section>
+        <h2>O que é esse evento:</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur
+            bradipiscing elit.</p>
+        <p>Curabitur sed lacus ut arcu fermentum volutpat.
+            Aliquam erat volutpat.</p>
+        <p>In hac habitasse platea dictumst. Suspendisse
+            potenti. Sed a quam ut arcu porttitor
+            faucibus.</p>
+    </section>
+
+    <section>
+        <h2>Dia e horário:</h2>
+        <p>O evento acontecerá dia 17/01 (Segunda-Feira) às 14h</p>
+    </section>
+
+    <section>
+        <h2>Local do Evento:</h2>
+        <p>Rua Rio de Janeiro, Nº 123, Bairro do Flamengo, RJ, Brasil.</p>
+    </section>
+
+    <form action="get_form.php" method="post">
+        <h2>Inscrição</h2>
+        <label for="name">Nome</label>
+        <input type="text" placeholder="insira seu nome" required> <br>
+
+        <label for="email">Email</label>
+        <input type="email" placeholder="insira seu email" required> <br>
+
+        <label for="evento">Evento</label>
+        <select name="events" id="event_select">
+            <option value="0">Escolha uma opção</option>
+            <option value="1">Java</option>
+            <option value="2">JavaScript</option>
+            <option value="3">Python</option>
+            <option value="4">C/C++</option>
+            <option value="5">Kotlin</option>
+        </select> <br>
+        
+        <button type="submit">enviar</button>
+    </form>
+
+    <footer>
+        Desenvolvido por <span>Douglas</span> | <a href="#">GitHub</a> | <a href="#">Linkedin</a>
+    </footer>
+</body>
+
+</html>

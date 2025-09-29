@@ -1,0 +1,92 @@
+/* CSS RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #10001f;
+    background-color: #e8e7ff;
+}
+
+header {
+    padding: 20px;
+    background: linear-gradient(90deg, rgb(105, 105, 255), rgb(255, 239, 208));
+    text-align: center;
+}
+
+header h1 {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+header p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+header nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none ;
+    font-weight: bold;
+}
+
+/* Seção */
+
+section {
+    padding: 20px;
+    margin: 10px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px ;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+/* Seção */
+article {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #dadada;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+article a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #6969ff;
+}
+
+article a:hover {
+    color: #ac89ff;
+}
+
+/* Footer */
+
+footer {
+    color: darkgrey;
+    text-align: center;
+}
+
+footer a {
+    text-decoration: none;
+    color: #6969ff;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

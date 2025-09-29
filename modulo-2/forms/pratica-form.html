@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praticando Formulário</title>
+</head>
+
+<body>
+    <header>
+        <h1>Praticando Formulário</h1>
+    </header>
+
+    <main>
+        <form action="processa_form.php" method="post">
+            <label for="name">Nome: </label>
+            <input type="text" placeholder="Joaozinho" required> <br> <br>
+
+            <label for="opcoes">Escolha uma opção:</label>
+            <select name="opcoes" id="opcoes">
+                <option value="opcao1">Opção 1</option>
+                <option value="opcao2">Opção 2</option>
+                <option value="opcao3">Opção 3</option>
+            </select> <br> <br>
+
+            <label for="textarea">Agente favorito:</label> <br>
+            <textarea name="mensagem" id="mensagem" placeholder="Digite sua mensagem..." cols="25" rows="3" required></textarea> <br> <br>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+    <nav>
+        <h2>Links Utilitários</h2>
+        <ul>
+            <li><a href="#">Link 1</a></li>
+            <li><a href="#">Link 2</a></li>
+            <li><a href="#">Link 3</a></li>
+        </ul>
+    </nav>
+    
+    <footer>
+        <p>&copy; Douglas Cabral - Todos os direitos reservados - <a href="#">Linkein</a> | <a href="#">GitHub</a></p>
+    </footer>
+</body>
+
+</html>
